@@ -1,0 +1,38 @@
+backend:
+  name: github
+  repo: MarshaveYang/mlnay-blog
+  branch: main
+  commit_messages:
+    create: "内容：新增《{{slug}}》"
+    update: "内容：更新《{{slug}}》"
+    delete: "内容：删除《{{slug}}》"
+    uploadMedia: "媒体：上传 {{path}}"
+    deleteMedia: "媒体：删除 {{path}}"
+
+locale: zh_Hans
+site_url: https://blog.mlnay.com
+display_url: https://blog.mlnay.com
+media_folder: public/images/uploads
+public_folder: /images/uploads
+
+collections:
+  - name: posts
+    label: 文章
+    label_singular: 文章
+    folder: content
+    extension: md
+    format: frontmatter
+    create: true
+    slug: "{{fields.slug}}"
+    identifier_field: title
+    summary: "{{title}} · {{date}}"
+    sortable_fields: ["date", "title", "category"]
+    fields:
+      - { name: title, label: 标题, widget: string }
+      - { name: slug, label: 网址标识（slug）, widget: string, pattern: ["^[a-z0-9]+(?:-[a-z0-9]+)*$", "只能用小写字母、数字和连字符"] }
+      - { name: date, label: 日期, widget: datetime, format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false }
+      - { name: description, label: 摘要, widget: text }
+      - { name: category, label: 分类, widget: select, options: ["选购指南"], default: "选购指南" }
+      - { name: tags, label: 标签, widget: list, default: [] }
+      - { name: author, label: 作者, widget: string, default: "mlnay" }
+      - { name: body, label: 正文, widget: markdown }
