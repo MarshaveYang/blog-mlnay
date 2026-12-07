@@ -2,7 +2,8 @@ backend:
   name: github
   repo: MarshaveYang/blog-mlnay
   branch: main
-  auth_endpoint: https://mlnay-decap-auth.marshaveyang.workers.dev/auth
+  base_url: https://mlnay-decap-auth.marshaveyang.workers.dev
+  auth_endpoint: auth
   commit_messages:
     create: "内容：新增《{{slug}}》"
     update: "内容：更新《{{slug}}》"
