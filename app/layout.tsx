@@ -14,7 +14,7 @@ const notoSansSC = Noto_Sans_SC({
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title: { default: `${site.title} · VPS 选购指南`, template: `%s · ${site.title}` },
+  title: { default: `${site.title}｜建筑师的出海手记`, template: `%s · ${site.title}` },
   description: site.description,
   alternates: { canonical: '/' },
   openGraph: { siteName: site.name, locale: 'zh_CN', type: 'website' },
