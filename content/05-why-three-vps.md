@@ -6,6 +6,7 @@ description: "三网优化 VPS 怎么选：搬瓦工、DMIT、V.PS 三款对比�
 category: "出海手记"
 tags: ["手记", "VPS", "三网优化"]
 author: "mlnay"
+order: 2
 ---
 
 > 上一篇手记里我留了个尾巴：主页上那三款 VPS 精选，到底是怎么选出来的。这一篇就来交作业。

@@ -7,6 +7,7 @@ export type PostMeta = {
   tags: string[]
   author: string
   readingMinutes: number
+  order?: number
 }
 
 export function formatDate(date: string): string {

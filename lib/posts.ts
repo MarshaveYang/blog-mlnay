@@ -39,6 +39,7 @@ function readPostFile(fileName: string): Post {
     tags: Array.isArray(data.tags) ? data.tags.map(String) : [],
     author: String(data.author ?? ''),
     readingMinutes: estimateReadingMinutes(content),
+    order: typeof data.order === 'number' ? data.order : undefined,
     body: content,
     format: fileName.endsWith('.mdx') ? 'mdx' : 'md',
   }
@@ -50,7 +51,7 @@ export function getAllPosts(): Post[] {
     .readdirSync(CONTENT_DIR)
     .filter((file) => /\.mdx?$/.test(file))
     .map(readPostFile)
-    .sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : a.title.localeCompare(b.title, 'zh')))
+    .sort((a, b) => (a.order ?? 999) - (b.order ?? 999) || (a.date < b.date ? 1 : a.date > b.date ? -1 : a.title.localeCompare(b.title, 'zh')))
 }
 
 export function toMeta({ body: _body, format: _format, ...meta }: Post): PostMeta {

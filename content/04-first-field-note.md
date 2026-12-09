@@ -6,6 +6,7 @@ description: "别人出海先订机票，我先搭脚手架。一个建筑师转
 category: "出海手记"
 tags: ["手记", "出海", "VPN"]
 author: "mlnay"
+order: 1
 ---
 
 > 这篇文章写给两类人：正在准备出海的人，和想宏观了解一下 VPN 技术的人。
