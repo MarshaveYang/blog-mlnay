@@ -3,9 +3,9 @@ title: "肉身尚未启程，数字工地已经开工"
 slug: "first-field-note"
 date: "2026-12-08"
 description: "别人出海先订机票，我先搭脚手架。一个建筑师转架构师的开工记录：为什么先建站，VPN 到底是怎么回事，以及三种联通海外的方案分别适合谁。"
-category: "出海手记"
+category: "实战手记"
 tags: ["手记", "出海", "VPN"]
-author: "mlnay"
+author: "YANG"
 order: 1
 ---
 

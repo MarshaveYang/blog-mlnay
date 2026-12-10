@@ -7,7 +7,7 @@ export function SiteFooter() {
         <div className="flex flex-col gap-2">
           <a href="https://mlnay.com" className="flex items-center gap-2 font-semibold tracking-tight">
             <img src="/logo-mark.png" width="32" height="32" alt="" className="size-8" />
-            <span>mlnay <span className="font-normal text-muted-foreground">· 慕岚奈</span></span>
+            <span>mlnay <span className="font-normal text-muted-foreground">· 出海营地</span></span>
           </a>
           <p className="text-sm text-muted-foreground">
             先爬山，再出海。路线图没画完之前，先把营地搭稳。

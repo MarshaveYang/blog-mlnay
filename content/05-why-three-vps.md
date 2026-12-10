@@ -3,9 +3,9 @@ title: "为什么我只推荐这三款 VPS"
 slug: "why-three-vps"
 date: "2026-12-08"
 description: "三网优化 VPS 怎么选：搬瓦工、DMIT、V.PS 三款对比。厂商口碑、三网优化、2C2G 下限、美西机房四条标准，以及缺货时先买哪款的实操打法。"
-category: "出海手记"
+category: "实战手记"
 tags: ["手记", "VPS", "三网优化"]
-author: "mlnay"
+author: "YANG"
 order: 2
 ---
 
