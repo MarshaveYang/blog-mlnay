@@ -3,9 +3,9 @@ title: "出海三件套之二：境外手机号"
 slug: "overseas-phone-number"
 date: "2026-12-09"
 description: "境外手机号有什么用、怎么选：香港 Club SIM 一年十几块保号，美国 ENC 实体卡寄到家带 Wi-Fi Calling，紫卡、Tello、giffgaff 点评，以及国行 iPhone 的大坑。"
-category: "出海手记"
+category: "实战手记"
 tags: ["手记", "手机号", "Club SIM", "ENC"]
-author: "mlnay"
+author: "YANG"
 order: 3
 ---
 
