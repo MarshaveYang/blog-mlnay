@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from 'next'
 import { Inter, Noto_Sans_SC } from 'next/font/google'
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
+import { BottomBar } from '@/components/bottom-bar'
 import { site } from '@/lib/site'
 import './globals.css'
 
@@ -21,10 +22,15 @@ export const metadata: Metadata = {
 }
 
 export const viewport: Viewport = {
-  themeColor: '#F5F0E6',
+  themeColor: [
+    { media: '(prefers-color-scheme: light)', color: '#ffffff' },
+    { media: '(prefers-color-scheme: dark)', color: '#0a0a0a' },
+  ],
   width: 'device-width',
   initialScale: 1,
 }
+
+const themeScript = `(function(){try{var t=localStorage.getItem('mlnay-theme');if(t!=='dark'&&t!=='light'){t=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme='light'}})()`
 
 export default function RootLayout({
   children,
@@ -32,11 +38,15 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="zh-CN" className={`${inter.variable} ${notoSansSC.variable} bg-background`}>
-      <body className="flex min-h-dvh flex-col antialiased">
+    <html lang="zh-CN" className={`${inter.variable} ${notoSansSC.variable}`} suppressHydrationWarning>
+      <body>
+        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
         <SiteHeader />
-        <div className="flex-1">{children}</div>
-        <SiteFooter />
+        <main className="wrap">
+          {children}
+          <SiteFooter />
+        </main>
+        <BottomBar />
       </body>
     </html>
   )
