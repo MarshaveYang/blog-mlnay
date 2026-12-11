@@ -35,7 +35,7 @@ function createAnchor(knownSlugs: Set<string>) {
 
 function Table(props: ComponentPropsWithoutRef<'table'>) {
   return (
-    <div role="region" aria-label="表格，可横向滚动" tabIndex={0} className="overflow-x-auto rounded-lg border border-border bg-card">
+    <div role="region" aria-label="表格，可横向滚动" tabIndex={0} className="table-wrap">
       <table {...props} />
     </div>
   )
