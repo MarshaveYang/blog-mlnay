@@ -5,7 +5,6 @@ import { ArrowLeft, ArrowRight } from 'lucide-react'
 import { PostBody } from '@/components/post-body'
 import { PostCard } from '@/components/post-card'
 import { PostMetaLine } from '@/components/post-meta-line'
-import { StockCta } from '@/components/stock-cta'
 import { getAdjacentPosts, getAllPosts, getPostBySlug, getRelatedPosts, toMeta } from '@/lib/posts'
 
 export const dynamicParams = false
@@ -97,8 +96,6 @@ export default async function PostPage({ params }: PageProps<'/blog/[slug]'>) {
           </ul>
         </section>
       )}
-
-      <StockCta />
     </div>
   )
 }
