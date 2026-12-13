@@ -62,6 +62,26 @@ export function getPostBySlug(slug: string): Post | undefined {
   return getAllPosts().find((post) => post.slug === slug)
 }
 
+export function getAdjacentPosts(post: Post): { prev?: PostMeta; next?: PostMeta } {
+  const siblings = getAllPosts()
+    .filter((candidate) => candidate.category === post.category)
+    .sort((a, b) =>
+      a.order !== undefined && b.order !== undefined
+        ? a.order - b.order
+        : a.date < b.date
+          ? -1
+          : a.date > b.date
+            ? 1
+            : a.title.localeCompare(b.title, 'zh'),
+    )
+  const index = siblings.findIndex((candidate) => candidate.slug === post.slug)
+  if (index === -1) return {}
+  return {
+    prev: index > 0 ? toMeta(siblings[index - 1]) : undefined,
+    next: index < siblings.length - 1 ? toMeta(siblings[index + 1]) : undefined,
+  }
+}
+
 export function getRelatedPosts(post: Post, limit = 3): PostMeta[] {
   return getAllPosts()
     .filter((candidate) => candidate.slug !== post.slug)
