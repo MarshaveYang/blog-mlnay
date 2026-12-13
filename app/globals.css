@@ -79,9 +79,6 @@ main{padding-bottom:120px}
 .post-nav-link:hover .post-nav-title{color:var(--accent)}
 .related{margin-top:56px}
 .related h2{font-size:20px;letter-spacing:-.01em}
-.stock-cta{margin-top:56px;padding-top:24px;border-top:1px solid var(--line)}
-.stock-cta h2{font-size:20px;letter-spacing:-.01em}
-.stock-cta p{margin-top:8px;font-size:14px;line-height:1.8}
 .btn{display:flex;align-items:center;justify-content:center;gap:6px;min-height:48px;margin-top:24px;padding:12px 20px;border-radius:999px;font-size:15px;font-weight:600;text-decoration:none}
 .btn svg{width:16px;height:16px}
 .btn.primary{background:var(--btn-bg);color:var(--btn-ink)}
