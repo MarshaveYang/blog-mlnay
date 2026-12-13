@@ -2,7 +2,7 @@
 title: "出海三件套之三：境外银行卡"
 slug: "overseas-bank-card"
 date: "2026-12-12"
-description: "从香港汇丰、ZA Bank 到大陆汇丰 Premier，再到香港和美国的信用卡：一个建筑师的境外银行卡经历。"
+description: "从香港汇丰、ZA Bank 到大陆汇丰 Premier，再到香港和美国的信用卡：一个架构师的境外银行卡经历。"
 category: "实战手记"
 author: "YANG"
 tags: ["手记", "银行卡", "汇丰", "Premier"]
