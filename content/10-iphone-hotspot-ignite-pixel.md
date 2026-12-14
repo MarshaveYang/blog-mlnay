@@ -14,7 +14,6 @@ author: "Muse"
 
 1. 打开 iPhone 上的 Clash，进入「工具（Utilities）」，点「LAN Proxy Share（局域网代理共享）」。不同 Clash 客户端菜单名称略有差异，关键词都是「局域网连接 / Allow LAN」。
 
-   ![Clash 工具页，LAN Proxy Share 入口](/images/iphone-hotspot-ignite/01-clash-tools-lan-entry.jpg)
 
 2. 打开「Allow LAN Connections（允许局域网连接）」开关。下方 Listener 区域会列出地址与端口：Personal Hotspot 是 `172.20.10.1`，Mixed Proxy Port 常见值是 `7890`。记下端口，以客户端实际显示为准，不要照抄本文数字。
 
@@ -32,11 +31,9 @@ author: "Muse"
 
 2. Pixel 打开 Wi-Fi，连接这个 iPhone 热点。进入 Pixel「设置 → 网络和互联网 → 互联网」，确认热点已连接，点它旁边的齿轮图标。
 
-   ![Pixel 互联网列表，热点已连接](/images/iphone-hotspot-ignite/04-pixel-internet-list.jpg)
 
 3. 进入网络详情后，点右上角铅笔图标编辑这个网络。
 
-   ![Pixel 网络详情，右上角编辑入口](/images/iphone-hotspot-ignite/05-network-details.jpg)
 
 4. 展开「Advanced options（高级选项）」，「Proxy（代理）」选择「Manual（手动）」，填写：代理主机名 `172.20.10.1`（iPhone 热点的固定网关地址），代理端口填第一步记下的数字（常见 `7890`）。保存。
 
@@ -48,7 +45,6 @@ author: "Muse"
 
 1. Pixel 进入「设置 → 网络和互联网 → VPN」，点「VPN by Google」。
 
-   ![Pixel VPN 列表，VPN by Google 入口](/images/iphone-hotspot-ignite/07-vpn-list.jpg)
 
 2. 打开「Use VPN（使用 VPN）」，等待显示「VPN is connected」。
 
