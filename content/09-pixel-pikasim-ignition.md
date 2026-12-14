@@ -17,9 +17,9 @@ order: 5
 
 常见办法有两种，都要改 Wi-Fi 的自定义设置。
 
-**办法一：iPhone 热点共享。** 第一步，在 iPhone 的 Clash 里开启「允许局域网连接」，记下代理端口。第二步，Pixel 连上 iPhone 热点，在当前 Wi-Fi 的高级配置里把代理设为手动：主机名填 `172.20.10.1`，端口一般是 `7890`。第三步，连上 VPN by Google 后，关掉 iPhone Clash 的局域网连接，把 Pixel 的 Wi-Fi 代理恢复原样。完成。
+**办法一：iPhone 热点共享。** 第一步，在 iPhone 的 Clash 里开启「允许局域网连接」，记下代理端口。第二步，Pixel 连上 iPhone 热点，在当前 Wi-Fi 的高级配置里把代理设为手动：主机名填 `172.20.10.1`，端口一般是 `7890`。第三步，连上 VPN by Google 后，关掉 iPhone Clash 的局域网连接，把 Pixel 的 Wi-Fi 代理恢复原样。完成。图文步骤见基线 [iPhone 热点共享点火 Pixel](/blog/iphone-hotspot-ignite-pixel)。
 
-**办法二：Pixel 本机 FlClash。** 第一步，在 FlClash 的「工具 → 高级网络」里关闭 VPN 模式。第二步，Pixel 当前 Wi-Fi 高级配置，代理设为手动：主机名填 `127.0.0.1`，端口依旧 `7890`。第三步，打开 VPN by Google 连上，再把 Wi-Fi 设置改回来，关掉 FlClash。完成。
+**办法二：Pixel 本机 FlClash。** 第一步，在 FlClash 的「工具 → 高级网络」里关闭 VPN 模式。第二步，Pixel 当前 Wi-Fi 高级配置，代理设为手动：主机名填 `127.0.0.1`，端口依旧 `7890`。第三步，打开 VPN by Google 连上，再把 Wi-Fi 设置改回来，关掉 FlClash。完成。图文步骤见基线 [Pixel 本机 FlClash 点火](/blog/flclash-ignite-pixel)。
 
 两种都能用，就是步骤多。我最近发现第三种：PikaSim 的 Forever eSIM。流量永不过期，1GB 是 14 美元，优惠码 `PIKAFRIEND` 能便宜一成，十二美元多。它在中国大陆能用，出口在英国或挪威。
 
@@ -37,7 +37,7 @@ order: 5
 
 投入就是一部手机加一张卡，之后没有月费。这是一个很不错的移动联通海外选择，仁者见仁。
 
-两个坑先说清：PikaSim 没有账号，购买后的秘密链接就是全部凭证，丢了找不回，务必存好；eSIM 只能下载一次，删掉就装不回来，排障时别随手删。
+两个坑先说清：PikaSim 没有账号，购买后的秘密链接就是全部凭证，丢了找不回，务必存好；eSIM 只能下载一次，删掉就装不回来，排障时别随手删。购买到点火的完整清单见基线 [PikaSim Forever eSIM 购买与点火](/blog/pikasim-forever-esim-ignition)。
 
 最后提醒：PikaSim 和 Google 的政策都可能变，价格以官网为准。Google 是大公司，政策变化可能性小；PikaSim 年轻，但投入就十几美元，无所谓。
 
