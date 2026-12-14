@@ -20,7 +20,6 @@ author: "Muse"
 
 2. 进入「Advanced configuration（高级配置）→ Network（网络）」。
 
-   ![FlClash 高级配置菜单，Network 入口](/images/flclash-ignite/02-advanced-configuration.jpg)
 
 3. 关闭页面顶部的「VPN」开关（灰色为关闭）。
 
@@ -28,7 +27,6 @@ author: "Muse"
 
 4. 回到「Dashboard（主页）」，点圆形启动按钮，确认 Status 显示 Running。此时它以代理模式监听本机 `127.0.0.1`，端口 `7890`。
 
-   ![FlClash 主页运行状态](/images/flclash-ignite/04-dashboard-running.jpg)
 
 ## 第二步：给当前 Wi-Fi 填写手动代理
 
@@ -43,7 +41,6 @@ author: "Muse"
 
 1. 进入「设置 → 网络和互联网 → VPN」，点「VPN by Google」。
 
-   ![Pixel VPN 列表，VPN by Google 入口](/images/flclash-ignite/06-vpn-list.jpg)
 
 2. 点「Use VPN（使用 VPN）」，等待显示「VPN is connected」。
 
