@@ -1,5 +1,6 @@
 ---
 title: "出海三件套之二：境外手机号"
+seoTitle: "境外手机号怎么选？Club SIM 与 ENC 使用体验"
 slug: "overseas-phone-number"
 date: "2026-12-09"
 description: "适合需要境外手机号收验证码、开海外账户的人：Club SIM 与 ENC 的使用体验，紫卡、Tello、giffgaff 点评，以及国行 iPhone 的提醒。"

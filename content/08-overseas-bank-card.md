@@ -1,5 +1,6 @@
 ---
 title: "出海三件套之三：境外银行卡"
+seoTitle: "香港银行卡怎么选？汇丰与 ZA Bank 开户经历"
 slug: "overseas-bank-card"
 date: "2026-12-12"
 description: "适合考虑香港银行卡与汇丰 Premier 的人：香港汇丰、ZA Bank 开户与使用经历，以及一地 Premier、全球 Premier 的维护成本。"

@@ -31,6 +31,7 @@ collections:
     sortable_fields: ["date", "title", "category"]
     fields:
       - { name: title, label: 标题, widget: string }
+      - { name: seoTitle, label: SEO 标题（可选，留空用标题）, widget: string, required: false }
       - { name: slug, label: 网址标识（slug）, widget: string, pattern: ["^[a-z0-9]+(?:-[a-z0-9]+)*$", "只能用小写字母、数字和连字符"] }
       - { name: date, label: 日期, widget: datetime, format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false }
       - { name: description, label: 摘要, widget: text }
