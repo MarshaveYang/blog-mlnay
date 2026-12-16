@@ -21,7 +21,7 @@ order: 5
 
 **办法二：Pixel 本机 FlClash。** 第一步，在 FlClash 的「工具 → 高级网络」里关闭 VPN 模式。第二步，Pixel 当前 Wi-Fi 高级配置，代理设为手动：主机名填 `127.0.0.1`，端口依旧 `7890`。第三步，打开 VPN by Google 连上，再把 Wi-Fi 设置改回来，关掉 FlClash。完成。图文步骤见基线 [Pixel 本机 FlClash 点火](/blog/flclash-ignite-pixel)。
 
-两种都能用，就是步骤多。我最近发现第三种：PikaSim 的 Forever eSIM。流量永不过期，1GB 是 14 美元，优惠码 `PIKAFRIEND` 能便宜一成，十二美元多。它在中国大陆能用，出口在英国或挪威。
+两种都能用，就是步骤多。我最近发现第三种：PikaSim 的 Forever eSIM。流量永不过期，1GB 是 14 美元，公开优惠码 `PIKAFRIEND` 能便宜一成，十二美元多。这个码没有佣金，纯属公开优惠。它在中国大陆能用，出口在英国或挪威。
 
 用法很简单：点火时用 PikaSim 的流量把 VPN by Google 连上，这一步只耗一点点流量。连上以后关掉 SIM 卡流量，改走 Wi-Fi，VPN 继续工作。1GB 只用来点火，能用很久。Pixel 是实体卡加 eSIM，PikaSim 走 eSIM，正好和[手记 03](/blog/overseas-phone-number)里的 ENC 实体卡共存，互不占用。
 
