@@ -41,6 +41,7 @@ export default function RootLayout({
     <html lang="zh-CN" className={`${inter.variable} ${notoSansSC.variable}`} suppressHydrationWarning>
       <body>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+        <script defer src="https://stats.mlnay.com/script.js" data-website-id="20eef475-4f13-4263-a027-40d477ae8642"></script>
         <SiteHeader />
         <main className="wrap">
           {children}
