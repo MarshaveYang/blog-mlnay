@@ -2,7 +2,7 @@
 title: "Pixel 加 PikaSim：一次点火，长期联通海外"
 slug: "pixel-pikasim-ignition"
 date: "2026-12-13"
-description: "Google Pixel 自带 VPN by Google，难的是第一次连上。PikaSim 永不过期流量只负责点火，之后走 Wi-Fi。"
+description: "适合想用 Pixel 自带 VPN by Google 联通海外的人：PikaSim Forever eSIM 点火的费用、出口选择与常见问题。"
 category: "实战手记"
 tags: ["手记", "Pixel", "PikaSim", "VPN"]
 author: "YANG"
