@@ -82,7 +82,7 @@ VPN 的全称是 Virtual Private Network，虚拟专用网络，本质是一种�
 
 当你开始认真准备出海——查资料、注册海外服务、远程办公——现成服务的短板就会暴露：不稳定、IP 质量差、说停就停。这时自己买一台海外 VPS（虚拟服务器）自建，是更稳的选择：机器是你的，流量只经过你自己的节点，成本每月几十到一百多元。
 
-代价是要学一点运维，选机器也要做功课：机房位置、线路质量、IP 信誉，都会影响体验。还有个现实问题：热门机型经常缺货。比如 DMIT 那个 $11.90/月的入门款，常年处于无货状态；搬瓦工每年黑五放出的三十多美元一年的特价机，圈内人管它叫"传家宝"，抢到就是赚到，抢不到只能等下一年。所以自建这条路，拼的不只是技术，还有耐心和手速——这也是本站做库存监控的原因。本站的 [VPS 精选](https://vps.mlnay.com) 每 30 分钟自动核价、查库存，我自己长期用的三家是：
+代价是要学一点运维，[选机器也要做功课](/blog/how-to-choose-vps)：机房位置、[线路质量](/blog/china-telecom-routes-cn2-gia-9929-cmin2)、IP 信誉，都会影响体验。还有个现实问题：[热门机型经常缺货](/blog/vps-restock-checklist)。比如 DMIT 那个 $11.90/月的入门款，常年处于无货状态；搬瓦工每年黑五放出的三十多美元一年的特价机，圈内人管它叫"传家宝"，抢到就是赚到，抢不到只能等下一年。所以自建这条路，拼的不只是技术，还有耐心和手速——这也是本站做库存监控的原因。本站的 [VPS 精选](https://vps.mlnay.com) 每 30 分钟自动核价、查库存，我自己长期用的三家是：
 
 | 商家 | 套餐 | 原始价 | 约人民币 | 适合 |
 |---|---|---|---|---|
@@ -90,7 +90,7 @@ VPN 的全称是 Virtual Private Network，虚拟专用网络，本质是一种�
 | DMIT | LAX.AS3.Pro.Pocket | $17.90/月 | ¥119/月 | 洛杉矶，性价比 |
 | V.PS | San Jose Essential | €9.95/月 | ¥72/月 | 圣何塞，入门价 |
 
-为什么选这三家，下一篇手记专门写。
+为什么选这三家，[手记 02](/blog/why-three-vps)专门写；机器买回来之后先装什么，看[这篇基线](/blog/vps-first-setup-ssh)。
 
 ### 方案三：硬件方案 Pixel 手机（适合数字游民）
 
@@ -98,7 +98,7 @@ VPN 的全称是 Virtual Private Network，虚拟专用网络，本质是一种�
 
 这类人可以考虑 Google Pixel 手机。感谢淘宝和闲鱼，国内能买到。Pixel 7 及以后机型内置了 Google 的 VPN 服务（VPN by Google）：以前它包含在 Google One 订阅里，2024 年 6 月 Google 停掉了订阅版，但 Pixel 内置版保留了下来，买手机即赠送、无需额外付费，系统级一键开启。
 
-要提醒的是：这项服务有支持国家/地区的限制，出口 IP 也不能自由选国家，买之前先确认你的账号和地区可用。
+要提醒的是：这项服务有支持国家/地区的限制，出口 IP 也不能自由选国家，买之前先确认你的账号和地区可用。内地使用还要先「点火」，我后来的实测写在[手记 05](/blog/pixel-pikasim-ignition)，三种点火办法另有基线：[iPhone 热点](/blog/iphone-hotspot-ignite-pixel)、[FlClash 本机](/blog/flclash-ignite-pixel)、[PikaSim eSIM](/blog/pikasim-forever-esim-ignition)。
 
 Pixel 还有个进阶玩法：连上 Google 的 VPN 后，把手机开成无线热点给笔记本用，笔记本就共享了这条通道；再往前一步，可以做链式代理——先经 Pixel 联通海外，再接一个美国的家庭宽带 IP（家宽 IP）落地，比如 [Webshare](https://www.webshare.io/?referral_code=ppu37me31neu) 这类家宽代理服务。本文含推荐链接，通过链接购买本站可能获得佣金，最终价格以商家结算页为准。家宽 IP 长得像普通美国家庭的上网地址，信誉比机房 IP 高得多，注册和登录一些对 IP 敏感的海外服务时，成功率明显不一样。这适合"走到哪用到哪"、又需要干净 IP 的人。
 
@@ -108,7 +108,7 @@ Pixel 还有个进阶玩法：连上 Google 的 VPN 后，把手机开成无线�
 
 但我越来越确信一件事：无论你最终走不走，先把联通海外的能力搭好，都不会亏。它是这个时代的基础设施，就像三十年前学英语、二十年前学电脑。
 
-这个站（mlnay.com）就是我的施工现场：VPS 核价、选型指南、开源小工具，全部免费、无需登录。正在施工的 X 工具，是给 X（原 Twitter）用户准备的效率工具，后面会慢慢放出来。
+这个站（mlnay.com）就是我的施工现场：VPS 库存监控、选型指南，全部免费、无需登录。二号营地 X 平台也已上线，给 X（原 Twitter）用户准备的免费效率工具都在 [x.mlnay.com](https://x.mlnay.com)，直接用。三号营地[手机卡](/blog/overseas-phone-number)（[ENC](/blog/enc-activation-wifi-calling)、[Club SIM](/blog/club-sim-activation-keeping) 基线）和四号营地[银行卡](/blog/overseas-bank-card)（[汇丰香港开户](/blog/hsbc-hk-account-opening)、[Premier 全球认可](/blog/hsbc-premier-global-recognition)、[环球转账](/blog/hsbc-global-transfers)基线）也都开工了。
 
 希望你能找到适合自己的信息渠道。安全帽请自备，我们工地见。
 
