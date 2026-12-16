@@ -17,12 +17,13 @@ export async function generateMetadata({ params }: PageProps<'/blog/[slug]'>): P
   const { slug } = await params
   const post = getPostBySlug(slug)
   if (!post) return {}
+  const seoTitle = post.seoTitle ?? post.title
   return {
-    title: post.title,
+    title: seoTitle,
     description: post.description,
     keywords: post.tags,
     alternates: { canonical: `/blog/${post.slug}` },
-    openGraph: { type: 'article', title: post.title, description: post.description, publishedTime: post.date },
+    openGraph: { type: 'article', title: seoTitle, description: post.description, publishedTime: post.date },
   }
 }
 

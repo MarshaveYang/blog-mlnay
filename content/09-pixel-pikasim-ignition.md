@@ -1,5 +1,6 @@
 ---
 title: "Pixel 加 PikaSim：一次点火，长期联通海外"
+seoTitle: "Pixel 与 PikaSim 使用体验：激活、费用与常见问题"
 slug: "pixel-pikasim-ignition"
 date: "2026-12-13"
 description: "适合想用 Pixel 自带 VPN by Google 联通海外的人：PikaSim Forever eSIM 点火的费用、出口选择与常见问题。"

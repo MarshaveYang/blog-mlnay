@@ -32,6 +32,7 @@ function readPostFile(fileName: string): Post {
   const slug = String(data.slug ?? fileName.replace(/\.mdx?$/, ''))
   return {
     title: String(data.title ?? slug),
+    seoTitle: data.seoTitle ? String(data.seoTitle) : undefined,
     slug,
     date: toDateString(data.date),
     description: String(data.description ?? ''),

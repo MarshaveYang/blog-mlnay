@@ -1,5 +1,6 @@
 export type PostMeta = {
   title: string
+  seoTitle?: string
   slug: string
   date: string
   description: string

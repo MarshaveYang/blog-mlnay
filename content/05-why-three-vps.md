@@ -1,5 +1,6 @@
 ---
 title: "为什么我只推荐这三款 VPS"
+seoTitle: "搬瓦工、DMIT、V.PS 怎么选？三款 VPS 价格与线路对比"
 slug: "why-three-vps"
 date: "2026-12-08"
 description: "适合刚从现成服务过渡到自建 VPS 的新手：搬瓦工、DMIT、V.PS 三款三网优化 VPS 的价格、线路对比，以及缺货时先买哪款。"
