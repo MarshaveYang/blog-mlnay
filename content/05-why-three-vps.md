@@ -69,6 +69,8 @@ $17.90/月，约 ¥119/月。2 核 2G、1.5TB 流量、4Gbps 带宽，三网回�
 
 所以 DMIT 的选法是按你家宽带运营商二选一：电信选 Pro，联通/移动选 EB。补一句原理：CN2 GIA 本质是电信的精品线路，联通、移动的流量绕道 CN2 回程，未必比走自家 9929/CMIN2 更优——这正是 EB 版存在的意义。它的短板也很实在：经常缺货，热门款一补货就被抢空，得盯着。
 
+Pro 和 EB 的价格、流量、退款与换 IP 规则，我让 Muse 整理成了基线[《DMIT 订购全流程》](/blog/dmit-ordering-guide)，下单前先对一遍。
+
 [查看 DMIT LAX.AS3.Pro.Pocket →](https://www.dmit.io/aff.php?aff=30071&pid=254)
 
 ### V.PS San Jose Essential —— 价格守门员
