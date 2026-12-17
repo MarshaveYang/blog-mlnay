@@ -38,7 +38,7 @@ order: 5
 
 投入就是一部手机加一张卡，之后没有月费。这是一个很不错的移动联通海外选择，仁者见仁。
 
-两个坑先说清：PikaSim 没有账号，购买后的秘密链接就是全部凭证，丢了找不回，务必存好；eSIM 只能下载一次，删掉就装不回来，排障时别随手删。购买到点火的完整清单见基线 [PikaSim Forever eSIM 购买与点火](/blog/pikasim-forever-esim-ignition)。
+两个坑先说清：PikaSim 没有账号，购买后的秘密链接就是全部凭证，丢了找不回，务必存好；eSIM 只能下载一次，删掉就装不回来，排障时别随手删。购买到点火的完整清单见基线 [PikaSim Forever eSIM 购买与点火](/blog/pikasim-forever-esim-ignition)。想先免费试，eSKIMO 新用户有免费不过期流量，领取与点火见基线 [eSKIMO 免费 250MB 不过期 eSIM](/blog/eskimo-free-esim-ignite-pixel)。
 
 最后提醒：PikaSim 和 Google 的政策都可能变，价格以官网为准。Google 是大公司，政策变化可能性小；PikaSim 年轻，但投入就十几美元，无所谓。
 
