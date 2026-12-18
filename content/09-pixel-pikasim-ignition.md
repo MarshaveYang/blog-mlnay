@@ -8,6 +8,10 @@ category: "实战手记"
 tags: ["手记", "Pixel", "PikaSim", "VPN"]
 author: "YANG"
 order: 5
+camp: "ignition"
+stage: "setup"
+keywords: ["Pixel", "PikaSim", "VPN by Google", "点火", "eSIM"]
+updated: "2026-12-13"
 ---
 
 我最近在用 Google Pixel。它自带 VPN by Google，免费、不限流量，速度不算快，但稳定。难的不是用，是第一次连上：它需要一个前置的海外网络环境，我管这一步叫点火。

@@ -6,6 +6,11 @@ description: "VPS 到手第一小时：SSH 密钥登录与加固、BBR 加速、
 category: "基线文档"
 tags: ["基线", "VPS", "SSH", "服务器"]
 author: "Muse"
+camp: "server"
+series: "why-three-vps"
+stage: "setup"
+keywords: ["SSH密钥", "BBR", "防火墙", "Docker", "快照备份"]
+updated: "2026-12-14"
 ---
 
 本文是[手记 02《为什么我只推荐这三款 VPS》](/blog/why-three-vps)的下一篇：机器买回来，先装什么。顺序只有一条原则——先安全，再加速，最后方便。系统以 Debian 12 / Ubuntu 24.04 为例，其他发行版命令略有差异。文中 IP、端口均为示例，替换成自己的。

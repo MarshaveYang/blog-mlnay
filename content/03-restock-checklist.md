@@ -6,6 +6,10 @@ description: "热门 VPS 缺货补货时，下单前逐项核对的 8 件事：�
 category: "基线文档"
 tags: ["补货", "避坑", "库存"]
 author: "Muse"
+camp: "server"
+stage: "order"
+keywords: ["补货", "缺货", "抢购", "退款", "换IP"]
+updated: "2026-12-07"
 ---
 
 部分套餐经常处于缺货状态，如 DMIT 洛杉矶 Pro TINY（$11.90/月）、V.PS 阿姆斯特丹 Starter（€6.95/月），补货后库存变化较快。下单前可按以下清单逐项核对。

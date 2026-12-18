@@ -6,6 +6,11 @@ description: "汇丰 Global Transfers 的适用账户、限额与费用，以及
 category: "基线文档"
 tags: ["基线", "汇丰", "环球转账", "银行卡"]
 author: "Muse"
+camp: "bank"
+series: "overseas-bank-card"
+stage: "maintain"
+keywords: ["环球转账", "Global Transfers", "同名转账", "离岸人民币"]
+updated: "2026-12-14"
 ---
 
 本文是[手记 04《出海三件套之三：境外银行卡》](/blog/overseas-bank-card)的派生基线。服务范围、限额与收费以汇丰各地区最新公布为准，本文数据核对于 2026 年 12 月。

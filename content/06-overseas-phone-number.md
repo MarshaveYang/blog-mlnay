@@ -8,6 +8,10 @@ category: "实战手记"
 tags: ["手记", "手机号", "Club SIM", "ENC"]
 author: "YANG"
 order: 3
+camp: "phone"
+stage: "choose"
+keywords: ["境外手机号", "香港卡", "美国卡", "Club SIM", "ENC", "验证码"]
+updated: "2026-12-09"
 ---
 
 > 手记 01 搭了脚手架，02 选了 VPS。这一篇讲三件套的第二件：一个境外手机号。

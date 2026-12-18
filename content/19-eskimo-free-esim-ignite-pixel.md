@@ -6,6 +6,11 @@ description: "eSKIMO 新用户免费 Global 流量、不过期、无需绑卡：
 category: "基线文档"
 tags: ["基线", "eSKIMO", "eSIM", "Pixel"]
 author: "Muse"
+camp: "ignition"
+series: "pixel-pikasim-ignition"
+stage: "order"
+keywords: ["eSKIMO", "免费eSIM", "250MB", "点火", "Pixel"]
+updated: "2026-12-16"
 ---
 
 本文是[手记 05《Pixel 加 PikaSim：一次点火，长期联通海外》](/blog/pixel-pikasim-ignition)的补充：除了付费的 PikaSim，还有一张可以先免费领的点火卡。eSKIMO（官网 eskimo.travel，新加坡公司 Datapro Technologies 运营）是纯数据 eSIM，无号码、无通话、无短信。

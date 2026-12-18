@@ -6,6 +6,11 @@ description: "汇丰 Premier 在一地达标、全球承认的规则：各地门
 category: "基线文档"
 tags: ["基线", "汇丰", "Premier", "银行卡"]
 author: "Muse"
+camp: "bank"
+series: "overseas-bank-card"
+stage: "maintain"
+keywords: ["Premier全球承认", "日均50万", "300元月费", "主关系行"]
+updated: "2026-12-14"
 ---
 
 本文是[手记 04《出海三件套之三：境外银行卡》](/blog/overseas-bank-card)的派生基线。规则以汇丰各地区最新公布为准，本文数据核对于 2026 年 12 月。

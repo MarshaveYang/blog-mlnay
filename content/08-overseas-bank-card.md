@@ -8,6 +8,10 @@ category: "实战手记"
 author: "YANG"
 tags: ["手记", "银行卡", "汇丰", "Premier"]
 order: 4
+camp: "bank"
+stage: "choose"
+keywords: ["香港银行卡", "汇丰", "HSBC", "ZA Bank", "Premier"]
+updated: "2026-12-12"
 ---
 
 从 2023 年底、2024 年初说起。疫情刚过去，香港保险突然火了，去香港开户的人也特别多。香港人往英国跑，大陆人往香港跑，我也跟着大潮去开了户。

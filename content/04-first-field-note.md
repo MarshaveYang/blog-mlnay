@@ -7,6 +7,10 @@ category: "实战手记"
 tags: ["手记", "出海", "VPN"]
 author: "YANG"
 order: 1
+camp: "intro"
+stage: "choose"
+keywords: ["慕岚奈", "没来呢", "VPN原理", "联通海外方案"]
+updated: "2026-12-08"
 ---
 
 > 这篇文章写给两类人：正在准备出海的人，和想宏观了解一下 VPN 技术的人。

@@ -6,6 +6,11 @@ description: "ENC 美国实体卡从下单、激活、开启 Wi-Fi Calling 到�
 category: "基线文档"
 tags: ["ENC", "手机号", "Wi-Fi Calling", "激活"]
 author: "Muse"
+camp: "phone"
+series: "overseas-phone-number"
+stage: "setup"
+keywords: ["ENC", "美国实体卡", "Wi-Fi Calling", "E911", "激活邮编", "保号"]
+updated: "2026-12-10"
 ---
 
 本文只整理 ENC 官网公开的购买、激活与续费规则，不含推荐意见。为什么选这张卡，见实战手记[《出海三件套之二：境外手机号》](/blog/overseas-phone-number)。

@@ -6,6 +6,11 @@ description: "汇丰香港个人账户开户的两种渠道、内地居民材料
 category: "基线文档"
 tags: ["基线", "汇丰", "香港开户", "银行卡"]
 author: "Muse"
+camp: "bank"
+series: "overseas-bank-card"
+stage: "setup"
+keywords: ["汇丰香港开户", "HSBC One", "Premier", "月费", "内地居民"]
+updated: "2026-12-14"
 ---
 
 本文是[手记 04《出海三件套之三：境外银行卡》](/blog/overseas-bank-card)的派生基线，把开户步骤拆开核对。开户要求与收费以汇丰香港最新公布为准，本文数据核对于 2026 年 12 月。
