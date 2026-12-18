@@ -6,6 +6,11 @@ description: "PikaSim Forever eSIM 14 美元每 GB、流量永不过期：购买
 category: "基线文档"
 tags: ["基线", "PikaSim", "eSIM", "Pixel"]
 author: "Muse"
+camp: "ignition"
+series: "pixel-pikasim-ignition"
+stage: "order"
+keywords: ["PikaSim", "Forever eSIM", "秘密链接", "PIKAFRIEND", "点火"]
+updated: "2026-12-14"
 ---
 
 本文是[手记 05《Pixel 加 PikaSim：一次点火，长期联通海外》](/blog/pixel-pikasim-ignition)第三种办法的详细版。PikaSim Forever eSIM 是纯数据 eSIM，无号码、无通话、无短信；流量永不过期，14 美元/GB，可买 1/3/5/10/20GB；在中国大陆可用，出口在英国或挪威。只用来点火时买 1GB 足够。

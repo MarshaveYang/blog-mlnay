@@ -6,7 +6,7 @@ const CONTENT_DIR = path.join(process.cwd(), 'content')
 const CHINESE_CHARS_PER_MINUTE = 400
 const LATIN_WORDS_PER_MINUTE = 200
 
-import type { PostMeta } from './post-types'
+import { CAMP_LABELS, STAGE_LABELS, type Camp, type PostMeta, type Stage } from './post-types'
 
 export type { PostMeta }
 
@@ -41,6 +41,11 @@ function readPostFile(fileName: string): Post {
     author: String(data.author ?? ''),
     readingMinutes: estimateReadingMinutes(content),
     order: typeof data.order === 'number' ? data.order : undefined,
+    camp: typeof data.camp === 'string' && data.camp in CAMP_LABELS ? (data.camp as Camp) : undefined,
+    series: data.series ? String(data.series) : undefined,
+    stage: typeof data.stage === 'string' && data.stage in STAGE_LABELS ? (data.stage as Stage) : undefined,
+    keywords: Array.isArray(data.keywords) ? data.keywords.map(String) : undefined,
+    updated: data.updated ? toDateString(data.updated) : undefined,
     body: content,
     format: fileName.endsWith('.mdx') ? 'mdx' : 'md',
   }

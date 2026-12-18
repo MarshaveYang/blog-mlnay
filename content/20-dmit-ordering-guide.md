@@ -6,6 +6,11 @@ description: "DMIT 洛杉矶 Pocket 两款同价同配置，差在线路：Pro �
 category: "基线文档"
 tags: ["基线", "VPS", "DMIT", "服务器"]
 author: "Muse"
+camp: "server"
+series: "why-three-vps"
+stage: "order"
+keywords: ["DMIT", "Pro", "EB", "Pocket", "洛杉矶", "换IP"]
+updated: "2026-12-17"
 ---
 
 本文是[手记 02《为什么我只推荐这三款 VPS》](/blog/why-three-vps)的订购篇：决定买 DMIT 之后，Pro 和 EB 选哪条。买回来之后装什么，见[《VPS 买回来先装什么》](/blog/vps-first-setup-ssh)；另一款的订购篇见[《搬瓦工订购全流程》](/blog/bandwagonhost-ordering-guide)。

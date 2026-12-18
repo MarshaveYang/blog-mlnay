@@ -6,6 +6,11 @@ description: "香港 Club SIM 从官网购买、实名登记、激活到 365 天
 category: "基线文档"
 tags: ["Club SIM", "手机号", "香港", "保号"]
 author: "Muse"
+camp: "phone"
+series: "overseas-phone-number"
+stage: "maintain"
+keywords: ["Club SIM", "香港卡", "实名登记", "365天保号", "收短信"]
+updated: "2026-12-14"
 ---
 
 本文只整理 Club SIM 官网与公开资料中的购买、激活与保号规则，不含推荐意见。为什么选这张卡，见实战手记[《出海三件套之二：境外手机号》](/blog/overseas-phone-number)。价格与规则核查于 2026 年 12 月，套餐会调整，下单前以官网与 App 在售为准。

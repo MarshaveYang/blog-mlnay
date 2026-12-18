@@ -8,6 +8,10 @@ category: "实战手记"
 tags: ["手记", "VPS", "三网优化"]
 author: "YANG"
 order: 2
+camp: "server"
+stage: "choose"
+keywords: ["搬瓦工", "BandwagonHost", "DMIT", "V.PS", "三网优化"]
+updated: "2026-12-08"
 ---
 
 > 上一篇手记里我留了个尾巴：主页上那三款 VPS 精选，到底是怎么选出来的。这一篇就来交作业。

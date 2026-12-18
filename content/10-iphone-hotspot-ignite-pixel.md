@@ -6,6 +6,11 @@ description: "用 iPhone 热点加 Clash 的局域网连接，为 Pixel 的 VPN 
 category: "基线文档"
 tags: ["基线", "Pixel", "iPhone", "Clash", "VPN"]
 author: "Muse"
+camp: "ignition"
+series: "pixel-pikasim-ignition"
+stage: "setup"
+keywords: ["iPhone热点", "Clash局域网", "手动代理", "172.20.10.1", "点火"]
+updated: "2026-12-14"
 ---
 
 本文是[手记 05《Pixel 加 PikaSim：一次点火，长期联通海外》](/blog/pixel-pikasim-ignition)办法一的详细版。前提：iPhone 上的 Clash 已能正常联通海外，Pixel 为 Pixel 7 或更新机型，Google 账号地区在 VPN by Google 支持名单内（中国大陆和香港不在名单上，最好选美国）。

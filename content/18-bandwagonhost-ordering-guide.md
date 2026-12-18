@@ -6,6 +6,11 @@ description: "搬瓦工 E-Commerce 40G 订购前核查：三网优化机房名�
 category: "基线文档"
 tags: ["基线", "VPS", "搬瓦工", "服务器"]
 author: "Muse"
+camp: "server"
+series: "why-three-vps"
+stage: "order"
+keywords: ["搬瓦工", "BandwagonHost", "E-Commerce", "迁机房", "退款"]
+updated: "2026-12-16"
 ---
 
 本文是[手记 02《为什么我只推荐这三款 VPS》](/blog/why-three-vps)的订购篇：决定买搬瓦工之后，下单页上怎么选才不选错。买回来之后装什么，见[《VPS 买回来先装什么》](/blog/vps-first-setup-ssh)。

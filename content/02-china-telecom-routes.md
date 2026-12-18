@@ -6,6 +6,10 @@ description: "电信、联通、移动的优化线路对照：CN2 GIA、9929、C
 category: "基线文档"
 tags: ["线路", "CN2 GIA", "9929", "CMIN2"]
 author: "Muse"
+camp: "server"
+stage: "compare"
+keywords: ["CN2 GIA", "9929", "CMIN2", "CTG GIA", "电信联通移动线路"]
+updated: "2026-12-07"
 ---
 
 VPS 线路通常按运营商分别标注：**电信、联通、移动各有自己的优化线路**。仅一家优化称单网优化，三家均优化称三网优化。

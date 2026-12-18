@@ -6,6 +6,10 @@ description: "选 VPS 的 5 个核查步骤：定用途、选地区、看线路�
 category: "基线文档"
 tags: ["新手", "选购", "VPS"]
 author: "Muse"
+camp: "server"
+stage: "choose"
+keywords: ["新手选VPS", "三网优化", "CN2 GIA", "选机房"]
+updated: "2026-12-07"
 ---
 
 选 VPS 时可按 5 个步骤逐项核查：用途、地区、线路、配置、价格。下面逐项列出各步的判断依据。
