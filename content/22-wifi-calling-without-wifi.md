@@ -2,7 +2,7 @@
 title: "Wi-Fi Calling 不用连 Wi-Fi：双卡借道蜂窝数据（iPhone 与 Pixel）"
 slug: "wifi-calling-without-wifi"
 date: "2026-12-18"
-description: "双卡手机上，境外号的 Wi-Fi Calling 可以借另一张卡的蜂窝数据承载，不连 Wi-Fi 也能接打电话、收发短信。iPhone 与 Pixel 8a 及以后的设置路径、运营商限制与实测结果（Pixel 9a + ENC + eSKIMO 组合不放行）。基线文档，由 Muse 根据公开资料整理。"
+description: "双卡手机上，境外号的 Wi-Fi Calling 可以借另一张卡的蜂窝数据承载，不连 Wi-Fi 也能接打电话、收发短信。iPhone 与 Pixel 8a 及以后的设置路径、运营商限制与实测结果（Pixel 9a + ENC + PikaSim 借道成功，关键是先关 VPN by Google）。基线文档，由 Muse 根据公开资料整理。"
 category: "基线文档"
 tags: ["Wi-Fi Calling", "双卡", "iPhone", "Pixel", "ENC"]
 author: "Muse"
@@ -57,7 +57,7 @@ Pixel 的情况分代际：
 
 - **Pixel 8a 及以后（含 Pixel 9a）**：Google 官方双卡文档给出了双卡同时通话的配置——两张卡都打开移动数据、为第二张卡打开「自动切换移动数据」、且第二张卡运营商支持 Wi-Fi 通话。这正是借道所需的组合：境外号的 Wi-Fi Calling 经自动切换借用数据卡的流量。设置路径：设置 → 网络和互联网 → SIM 卡，逐项打开；境外号的 Wi-Fi 通话在 SIM 卡详情里打开（菜单名称因系统版本而异）。
 - **Pixel 8 及以前**：官方文档只说明通话时数据走通话卡、「通话期间使用数据」等行为，没有给出等价的双卡借道保证。
-- **手动开关已被移除**：早期 Android 有单独的「Backup Calling」开关，Android 14 起该手动开关被移除，是否可用改由运营商配置与自动切换逻辑决定。也就是说，Pixel 上没有一个保证生效的开关，设置齐全后仍要实测；运营商配置不放行时，借道不会发生。
+- **手动开关已被移除**：早期 Android 有单独的「Backup Calling」开关，Android 14 起该手动开关被移除，是否可用改由运营商配置与自动切换逻辑决定。也就是说，Pixel 上没有一个保证生效的开关，设置齐全后仍要实测；下文实测表明 ENC 这一组合可以借道，但受 VPN 等变量干扰。
 
 ![Pixel 设置示意图](/images/wifi-calling-without-wifi/03-pixel-steps.jpg)
 
@@ -65,11 +65,17 @@ Pixel 的情况分代际：
 
 Pixel 的卡位组合也要注意：Pixel 9a 等机型为一张实体卡 + 一张 eSIM。若境外号是 ENC 实体卡，数据通道就只能来自 eSIM（如旅行数据 eSIM）；想用国内实体卡的数据借道，卡位不够，需换组合。
 
-### 实测：Pixel 9a + ENC + eSKIMO，此组合不放行
+### 实测：Pixel 9a + ENC + PikaSim，借道成功
 
-2026-12-18 实测（Mars 的 Pixel 9a，美国版）：ENC 实体卡 + eSKIMO eSIM，eSIM 开数据漫游供数据，关闭 Wi-Fi。结果 ENC 线路显示 **Emergency Calls Only**（仅限紧急呼叫），没有出现 Wi-Fi Calling 标识，借道未生效。
+2026-12-18 实测（Mars 的 Pixel 9a，美国版），成功顺序如下：
 
-也就是说，Pixel 9a 这一组合下运营商配置不放行 Backup Calling，设置齐全也借不到道；这与 iPhone 形成对照——同一类双卡借道在 iPhone 上可用（见上文）。Pixel 用户不要把「不用连 Wi-Fi」当作 ENC 的可用方式规划，内地使用仍以连 Wi-Fi 的 Wi-Fi Calling 为准；换运营商组合或系统版本后可再实测，结论以实测为准。
+1. 先连 Wi-Fi，确认 ENC 的 Wi-Fi Calling 本身正常注册。
+2. **关闭 VPN by Google**——这是关键变量：VPN 开着时，IMS 隧道的路由会被干扰，借道注册不上。
+3. eSIM 换用 PikaSim，确认它的数据确实能上网（关 Wi-Fi 后先打开网页验证，不要只看信号图标）。
+4. 直接关闭 Wi-Fi（未开飞行模式）。
+5. 结果：ENC 持续显示 Wi-Fi Calling 标识，连接稳定，发送短信正常。
+
+此前同日的一次测试曾失败：ENC 实体卡 + eSKIMO eSIM 开数据漫游、关闭 Wi-Fi 后，ENC 显示 **Emergency Calls Only**（仅限紧急呼叫）。两次测试之间有两个变量变化——VPN by Google 由开转关、数据 eSIM 由 eSKIMO 换成 PikaSim——因此不能断定是哪一个单独决定成败；但「先关 VPN、再确认 eSIM 数据真通」是目前实测成功的组合。结论修正：**Pixel 可以借道**，不是运营商配置一律不放行；借道不生效时，先按这个顺序排查，再谈配置问题。
 
 ## 运营商限制：ENC 与 Club SIM
 
@@ -84,7 +90,7 @@ Pixel 的卡位组合也要注意：Pixel 9a 等机型为一张实体卡 + 一�
 2. Wi-Fi 通话开关是否开在境外号线路上，而不是国内号。
 3. 蜂窝数据是否选在有信号、有流量的数据卡上；iPhone 的「允许切换蜂窝数据」、Pixel 的「自动切换移动数据」与双卡移动数据是否按上文打开。
 4. 数据卡网络是否放行隧道流量（部分网络会拦截 Wi-Fi Calling 所需的 UDP/IPsec 流量），换数据卡或换地点再试。
-5. 重启手机后关 Wi-Fi 等待数分钟再测，注册需要时间。
+6. 重启手机后关 Wi-Fi 等待数分钟再测，注册需要时间。
 
 ## 一页核查表
 
@@ -94,7 +100,7 @@ Pixel 的卡位组合也要注意：Pixel 9a 等机型为一张实体卡 + 一�
 | 数据线路 | 蜂窝数据选数据卡 | 两卡移动数据都开 |
 | 借道开关 | 允许切换蜂窝数据（按需） | 自动切换移动数据 |
 | 生效确认 | 关 Wi-Fi 后仍显 Wi-Fi 标识 | 关 Wi-Fi 后短信电话实测 |
-| 主要变数 | 运营商是否开通 | 运营商配置是否放行（9a+ENC+eSKIMO 实测不放行） |
+| 主要变数 | 运营商是否开通 | VPN 干扰与数据卡是否真通（9a+ENC+PikaSim 关 VPN 后实测成功） |
 
 ## 来源
 
