@@ -2,7 +2,7 @@
 title: "Wi-Fi Calling 不用连 Wi-Fi：双卡借道蜂窝数据（iPhone 与 Pixel）"
 slug: "wifi-calling-without-wifi"
 date: "2026-12-18"
-description: "双卡手机上，境外号的 Wi-Fi Calling 可以借另一张卡的蜂窝数据承载，不连 Wi-Fi 也能接打电话、收发短信。iPhone 与 Pixel 8a 及以后的设置路径、运营商限制与实测方法。基线文档，由 Muse 根据公开资料整理。"
+description: "双卡手机上，境外号的 Wi-Fi Calling 可以借另一张卡的蜂窝数据承载，不连 Wi-Fi 也能接打电话、收发短信。iPhone 与 Pixel 8a 及以后的设置路径、运营商限制与实测结果（Pixel 9a + ENC + eSKIMO 组合不放行）。基线文档，由 Muse 根据公开资料整理。"
 category: "基线文档"
 tags: ["Wi-Fi Calling", "双卡", "iPhone", "Pixel", "ENC"]
 author: "Muse"
@@ -65,6 +65,12 @@ Pixel 的情况分代际：
 
 Pixel 的卡位组合也要注意：Pixel 9a 等机型为一张实体卡 + 一张 eSIM。若境外号是 ENC 实体卡，数据通道就只能来自 eSIM（如旅行数据 eSIM）；想用国内实体卡的数据借道，卡位不够，需换组合。
 
+### 实测：Pixel 9a + ENC + eSKIMO，此组合不放行
+
+2026-12-18 实测（Mars 的 Pixel 9a，美国版）：ENC 实体卡 + eSKIMO eSIM，eSIM 开数据漫游供数据，关闭 Wi-Fi。结果 ENC 线路显示 **Emergency Calls Only**（仅限紧急呼叫），没有出现 Wi-Fi Calling 标识，借道未生效。
+
+也就是说，Pixel 9a 这一组合下运营商配置不放行 Backup Calling，设置齐全也借不到道；这与 iPhone 形成对照——同一类双卡借道在 iPhone 上可用（见上文）。Pixel 用户不要把「不用连 Wi-Fi」当作 ENC 的可用方式规划，内地使用仍以连 Wi-Fi 的 Wi-Fi Calling 为准；换运营商组合或系统版本后可再实测，结论以实测为准。
+
 ## 运营商限制：ENC 与 Club SIM
 
 - **ENC（美国号）**：Wi-Fi Calling 是其在内地使用的核心方式，账户侧开通并登记 E911 地址后，手机侧打开开关即可。借道时隧道出口 IP 来自数据卡网络；个别运营商会限制 Wi-Fi Calling 的注册来源地，借道不生效时先回到 Wi-Fi 环境确认 Wi-Fi Calling 本身正常，再排查借道设置。
@@ -88,7 +94,7 @@ Pixel 的卡位组合也要注意：Pixel 9a 等机型为一张实体卡 + 一�
 | 数据线路 | 蜂窝数据选数据卡 | 两卡移动数据都开 |
 | 借道开关 | 允许切换蜂窝数据（按需） | 自动切换移动数据 |
 | 生效确认 | 关 Wi-Fi 后仍显 Wi-Fi 标识 | 关 Wi-Fi 后短信电话实测 |
-| 主要变数 | 运营商是否开通 | 运营商配置是否放行 |
+| 主要变数 | 运营商是否开通 | 运营商配置是否放行（9a+ENC+eSKIMO 实测不放行） |
 
 ## 来源
 
