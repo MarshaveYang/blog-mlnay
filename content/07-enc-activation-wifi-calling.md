@@ -44,6 +44,8 @@ updated: "2026-12-10"
 
 两点边界：Wi-Fi Calling 与国际漫游均不支持彩信（图片短信），文字验证码不受影响；不同地区销售的手机对境外卡 Wi-Fi Calling 的支持程度不同，买卡前应先确认自己手机的型号与销售地区，细节见[手记 03](/blog/overseas-phone-number)。
 
+双卡时还有一种用法：不连 Wi-Fi，让 ENC 借另一张卡的蜂窝数据走 Wi-Fi Calling，iPhone 与 Pixel 均有实测路径（Pixel 需先关 VPN by Google）。设置与排查见基线[《Wi-Fi Calling 不用连 Wi-Fi：双卡借道蜂窝数据》](/blog/wifi-calling-without-wifi)。
+
 ## 续费与保号规则
 
 - **自动续费**：个人中心可开启自动续费，也可手动续费或用账户余额支付。开启后应确认绑定的支付方式长期有效。
