@@ -20,7 +20,7 @@ updated: "2026-12-12"
 
 汇丰香港的 App 在大陆就能下载，不需要另外想办法。下载后可以在 App 里预约开户，唯一麻烦的是人要肉身到香港：连上香港的 Wi-Fi，继续在 App 里在线开户，非常方便。材料、渠道和月费的核查清单见基线 [汇丰香港开户全流程](/blog/hsbc-hk-account-opening)。
 
-开完才发现，汇丰 App 里买港股、美股还要填表格，比较麻烦。刚好人还在香港，我又开了 ZA Bank，在它的 App 里买美股就方便多了。ZA Bank 的入资，从我的汇丰账户转过去。
+开完才发现，汇丰 App 里买港股、美股还要填表格，比较麻烦。刚好人还在香港，我又开了 ZA Bank，在它的 App 里买美股就方便多了。ZA Bank 的入资，从我的汇丰账户转过去。访港旅客用内地身份证开 ZA Bank 的资格与材料清单，见基线 [ZA Bank 开户全流程](/blog/za-bank-account-opening-guide)。
 
 ## 一地 Premier，全球 Premier
 
