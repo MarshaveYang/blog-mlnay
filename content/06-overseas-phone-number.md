@@ -4,8 +4,6 @@ seoTitle: "境外手机号怎么选？Club SIM 与 ENC 使用体验"
 slug: "overseas-phone-number"
 date: "2026-12-09"
 description: "适合需要境外手机号收验证码、开海外账户的人：Club SIM 与 ENC 的使用体验，紫卡、Tello、giffgaff 点评，以及国行 iPhone 的提醒。"
-
-保号动作与停用规则见基线《[giffgaff 保号：6 个月一次动作，收短信不算数](/blog/giffgaff-keep-number-guide)》。
 category: "实战手记"
 tags: ["手记", "手机号", "Club SIM", "ENC"]
 author: "YANG"
@@ -71,6 +69,8 @@ ENC（迎客移动）是我现在的主力美国号。底层是 T-Mobile 网络�
 - **Ultra Mobile PayGo（紫卡）**：T-Mobile 网络，$3/月保号，曾经是美卡神卡。续费是钱包模式：往钱包充值、每月自动扣 $3，也可以绑卡开 Auto Renew 自动给钱包续钱；钱包没钱、60 天不付款，号码注销。但现在靠谱的新卡难买，风控和封号比以前严。手上有就继续用，没有就别硬找。
 - **Tello**：同为 T-Mobile 原生号，$5/月起，官网自助下单，套餐默认自动续费扣款。便宜，但激活要自己动手；注意它的条款要求主要在美国使用，长期在国内用有被封的风险，适合愿意折腾、且能接受这个风险的人。
 - **英国 giffgaff**：+44 号码，免实名，激活充 £10，之后每 180 天发一条短信（扣 £0.30）就能保号，年成本约 £0.60，没有自动续费，全靠自己记日子。内地基站直收短信免费。但要泼一盆冷水：2026 年起 giffgaff 开始批量断开长期在英国境外使用的号码，不少国内用户中招。它的条款要求主要在英国使用，长期在内地养号现在风险明显上升，新手慎入。
+
+  保号动作与停用规则见基线《[giffgaff 保号：6 个月一次动作，收短信不算数](/blog/giffgaff-keep-number-guide)》。
 
 ## 一个大坑：国行 iPhone 的 Wi-Fi Calling
 
