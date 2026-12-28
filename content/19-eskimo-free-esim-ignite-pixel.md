@@ -10,7 +10,7 @@ camp: "ignition"
 series: "pixel-pikasim-ignition"
 stage: "order"
 keywords: ["eSKIMO", "免费eSIM", "250MB", "点火", "Pixel"]
-updated: "2026-12-16"
+updated: "2026-12-28"
 ---
 
 本文是[手记 05《Pixel 加 PikaSim：一次点火，长期联通海外》](/blog/pixel-pikasim-ignition)的补充：除了付费的 PikaSim，还有一张可以先免费领的点火卡。eSKIMO（官网 eskimo.travel，新加坡公司 Datapro Technologies 运营）是纯数据 eSIM，无号码、无通话、无短信。
@@ -58,7 +58,7 @@ updated: "2026-12-16"
 
 | | eSKIMO 免费流量 | PikaSim Forever |
 |---|---|---|
-| 价格 | 免费 250MB（活动口径或有 500MB） | 14 美元/GB，码 `PIKAFRIEND` 九折 |
+| 价格 | 免费 250MB（活动口径或有 500MB） | 14 美元/GB，公开码 `PIKAFRIEND` 九折（无佣金） |
 | 有效期 | 不过期（两年不活跃注销） | 永不过期，无账号 |
 | 点火次数 | 约一百多次 | 1GB 约五百次量级 |
 | 凭证 | App 账号，可找回 | 秘密链接，丢了无法恢复 |
@@ -74,4 +74,4 @@ updated: "2026-12-16"
 - **两年不活跃**：每年至少连一次 eSKIMO 网络或用一点流量，避免账户注销余额作废。
 - **活动结束**：免费活动为限时推广，领到手的流量不过期；没领到的以官网最新活动为准。
 
-资料核查：2026-12-16 查 eSKIMO 官网活动页与套餐页（eskimo.travel），价格与活动以官网为准。
+资料核查：2026-12-16 查 eSKIMO 官网活动页与套餐页（eskimo.travel），价格与活动以官网为准；PikaSim 14 美元/GB 于 2026-12-28 复核。

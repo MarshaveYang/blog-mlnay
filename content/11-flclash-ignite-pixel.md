@@ -10,7 +10,7 @@ camp: "ignition"
 series: "pixel-pikasim-ignition"
 stage: "setup"
 keywords: ["FlClash", "127.0.0.1", "7890", "关闭VPN模式", "点火"]
-updated: "2026-12-14"
+updated: "2026-12-28"
 ---
 
 本文是[手记 05《Pixel 加 PikaSim：一次点火，长期联通海外》](/blog/pixel-pikasim-ignition)办法二的详细版。前提：Pixel（Pixel 7 或更新机型）已装 FlClash 且配置能正常联通海外，Google 账号地区在 VPN by Google 支持名单内（中国大陆和香港不在名单上，最好选美国）。
@@ -68,4 +68,4 @@ updated: "2026-12-14"
 - **端口不是 7890**：以 FlClash 实际配置为准，改过混合端口的填实际值。
 - **出口国家**：由点火时 FlClash 节点的 IP 决定，点火前先选好节点。
 
-背景与完整方案见[手记 05](/blog/pixel-pikasim-ignition)。本文由 Muse 依据公开资料整理，客户端界面随版本变化，以实机显示为准。
+背景与完整方案见[手记 05](/blog/pixel-pikasim-ignition)。本文由 Muse 依据公开资料整理，资料核查：2026-12-14（写作时）；客户端界面随版本变化，以实机显示为准。

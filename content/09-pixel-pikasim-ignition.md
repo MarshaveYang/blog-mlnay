@@ -11,7 +11,7 @@ order: 5
 camp: "ignition"
 stage: "setup"
 keywords: ["Pixel", "PikaSim", "VPN by Google", "点火", "eSIM"]
-updated: "2026-12-13"
+updated: "2026-12-28"
 ---
 
 我最近在用 Google Pixel。它自带 VPN by Google，免费、不限流量，速度不算快，但稳定。难的不是用，是第一次连上：它需要一个前置的海外网络环境，我管这一步叫点火。
@@ -44,5 +44,5 @@ updated: "2026-12-13"
 
 两个坑先说清：PikaSim 没有账号，购买后的秘密链接就是全部凭证，丢了找不回，务必存好；eSIM 只能下载一次，删掉就装不回来，排障时别随手删。购买到点火的完整清单见基线 [PikaSim Forever eSIM 购买与点火](/blog/pikasim-forever-esim-ignition)。想先免费试，eSKIMO 新用户有免费不过期流量，领取与点火见基线 [eSKIMO 免费 250MB 不过期 eSIM](/blog/eskimo-free-esim-ignite-pixel)。
 
-最后提醒：PikaSim 和 Google 的政策都可能变，价格以官网为准。Google 是大公司，政策变化可能性小；PikaSim 年轻，但投入就十几美元，无所谓。
+最后提醒：PikaSim 和 Google 的政策都可能变；文中 14 美元/GB 为 2026-12-28 核查价，价格以官网为准。Google 是大公司，政策变化可能性小；PikaSim 年轻，但投入就十几美元，无所谓。
 
