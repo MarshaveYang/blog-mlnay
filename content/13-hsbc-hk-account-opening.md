@@ -10,7 +10,7 @@ camp: "bank"
 series: "overseas-bank-card"
 stage: "setup"
 keywords: ["汇丰香港开户", "HSBC One", "Premier", "月费", "内地居民"]
-updated: "2026-12-14"
+updated: "2026-12-28"
 ---
 
 本文是[手记 04《出海三件套之三：境外银行卡》](/blog/overseas-bank-card)的派生基线，把开户步骤拆开核对。开户要求与收费以汇丰香港最新公布为准，本文数据核对于 2026 年 12 月。
@@ -18,7 +18,7 @@ updated: "2026-12-14"
 ## 先选账户等级
 
 1. **HSBC One**：综合账户，港币储蓄/往来、外币储蓄、定期、投资在一个账户。2026 年 1 月 1 日起新开户的非香港身份证客户，总理财值（TRB）低于 10,000 港币时月费 100 港币；香港身份证客户无此月费。
-2. **HSBC Premier（卓越理财）**：总理财值 1,000,000 港币或以上；或已在其他国家/地区取得 Premier 资格（见派生基线 02）。低于门槛月费 380 港币；官网现行优惠为首 6 个月低额结存服务费豁免（优惠期至 2026 年 12 月 31 日，以申请时条款为准），不是长期规则。
+2. **HSBC Premier（卓越理财）**：总理财值 1,000,000 港币或以上；或已在其他国家/地区取得 Premier 资格（见[《一地 Premier，全球 Premier》](/blog/hsbc-premier-global-recognition)）。低于门槛月费 380 港币；官网现行优惠为首 6 个月低额结存服务费豁免（优惠期至 2026 年 12 月 31 日，以申请时条款为准），不是长期规则。
 
 ![HSBC HK App 首页，HSBC One 账户](/images/hsbc-baseline/hk-home-hsbc-one.jpg)
 
@@ -49,7 +49,7 @@ updated: "2026-12-14"
 
 1. 确认月费规则：自己属于哪一档、总理财值门槛多少、豁免期到何时。
 2. 开通手机银行与保安编码器/流动保安编码，测试登录。
-3. 如已在其他地区有 Premier，申请关联（见派生基线 02），可免香港低余额月费。
+3. 如已在其他地区有 Premier，申请关联（见[《一地 Premier，全球 Premier》](/blog/hsbc-premier-global-recognition)），可免香港低余额月费。
 4. 保存开户文件与客户号码，记录分行与客户经理联系方式。
 
 ![HSBC HK App 支援页面](/images/hsbc-baseline/hk-support.jpg)

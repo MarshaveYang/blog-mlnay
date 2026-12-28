@@ -2,7 +2,7 @@
 title: "ENC 购买、激活与 Wi-Fi Calling：操作核查清单"
 slug: "enc-activation-wifi-calling"
 date: "2026-12-10"
-description: "ENC 美国实体卡从下单、激活、开启 Wi-Fi Calling 到续费保号的公开规则整理：激活邮编决定税费、E911 地址、保号 120 天上限与 90 天停用规则。基线文档，由 Muse 根据公开资料整理。"
+description: "ENC 美国实体卡从下单、激活、开启 Wi-Fi Calling 到续费保号的公开规则整理：激活邮编决定税费、E911 地址、保号 120 天上限与 90 天闲置回收规则。基线文档，由 Muse 根据公开资料整理。"
 category: "基线文档"
 tags: ["ENC", "手机号", "Wi-Fi Calling", "激活"]
 author: "Muse"
@@ -10,7 +10,7 @@ camp: "phone"
 series: "overseas-phone-number"
 stage: "setup"
 keywords: ["ENC", "美国实体卡", "Wi-Fi Calling", "E911", "激活邮编", "保号"]
-updated: "2026-12-10"
+updated: "2026-12-28"
 ---
 
 本文只整理 ENC 官网公开的购买、激活与续费规则，不含推荐意见。为什么选这张卡，见实战手记[《出海三件套之二：境外手机号》](/blog/overseas-phone-number)。
@@ -60,7 +60,7 @@ updated: "2026-12-10"
 | 下单 | 实体卡 / eSIM 与手机匹配；直营还是渠道卡；标价不含税 |
 | 激活 | ICCID 不带末尾 F；激活邮编决定税率且不可后改；E911 州与邮编一致 |
 | 开通 | 账户侧与手机侧 Wi-Fi Calling 都打开；短信与通话双向实测 |
-| 续费 | 自动续费支付方式有效；保号一次最长 120 天；90 天未激活永久停用 |
+| 续费 | 自动续费支付方式有效；保号一次最长 120 天；连续 90 天闲置未用，ENC 有权终止账户并回收号码 |
 
 ## 资料核查
 
