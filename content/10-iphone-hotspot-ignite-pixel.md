@@ -10,7 +10,7 @@ camp: "ignition"
 series: "pixel-pikasim-ignition"
 stage: "setup"
 keywords: ["iPhone热点", "Clash局域网", "手动代理", "172.20.10.1", "点火"]
-updated: "2026-12-14"
+updated: "2026-12-28"
 ---
 
 本文是[手记 05《Pixel 加 PikaSim：一次点火，长期联通海外》](/blog/pixel-pikasim-ignition)办法一的详细版。前提：iPhone 上的 Clash 已能正常联通海外，Pixel 为 Pixel 7 或更新机型，Google 账号地区在 VPN by Google 支持名单内（中国大陆和香港不在名单上，最好选美国）。
@@ -71,4 +71,4 @@ updated: "2026-12-14"
 - **VPN by Google 入口不存在**：多为 Google 账号地区不在支持名单，或机型早于 Pixel 7。先查账号地区。
 - **出口国家**：由点火时 Clash 节点的 IP 决定，节点在哪个国家，出口就是哪个国家，点火前先选好节点。
 
-背景与完整方案见[手记 05](/blog/pixel-pikasim-ignition)。本文由 Muse 依据公开资料整理，客户端界面随版本变化，以实机显示为准。
+背景与完整方案见[手记 05](/blog/pixel-pikasim-ignition)。本文由 Muse 依据公开资料整理，资料核查：2026-12-14（写作时）；客户端界面随版本变化，以实机显示为准。

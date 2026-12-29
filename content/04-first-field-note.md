@@ -10,7 +10,7 @@ order: 1
 camp: "intro"
 stage: "choose"
 keywords: ["慕岚奈", "没来呢", "VPN原理", "联通海外方案"]
-updated: "2026-12-08"
+updated: "2026-12-28"
 ---
 
 > 这篇文章写给两类人：正在准备出海的人，和想宏观了解一下 VPN 技术的人。
@@ -93,6 +93,8 @@ VPN 的全称是 Virtual Private Network，虚拟专用网络，本质是一种�
 | 搬瓦工 | E-Commerce VPS · 3C/2G/40G | $89.99/季 | ¥200/月 | 线路稳，主力机 |
 | DMIT | LAX.AS3.Pro.Pocket | $17.90/月 | ¥119/月 | 洛杉矶，性价比 |
 | V.PS | San Jose Essential | €9.95/月 | ¥72/月 | 圣何塞，入门价 |
+
+表内价格 2026-12-28 核查；「约人民币」为核查时汇率折算的取整快照，实际以商家结算页为准。
 
 为什么选这三家，[手记 02](/blog/why-three-vps)专门写；机器买回来之后先装什么，看[这篇基线](/blog/vps-first-setup-ssh)。
 

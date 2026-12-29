@@ -10,7 +10,7 @@ camp: "ignition"
 series: "pixel-pikasim-ignition"
 stage: "order"
 keywords: ["PikaSim", "Forever eSIM", "秘密链接", "PIKAFRIEND", "点火"]
-updated: "2026-12-14"
+updated: "2026-12-28"
 ---
 
 本文是[手记 05《Pixel 加 PikaSim：一次点火，长期联通海外》](/blog/pixel-pikasim-ignition)第三种办法的详细版。PikaSim Forever eSIM 是纯数据 eSIM，无号码、无通话、无短信；流量永不过期，14 美元/GB，可买 1/3/5/10/20GB；在中国大陆可用，出口在英国或挪威。只用来点火时买 1GB 足够。
@@ -21,7 +21,7 @@ updated: "2026-12-14"
 
    ![PikaSim 首页套餐类型，Forever 入口](/images/pikasim-ignite/01-pikasim-home-forever.jpg)
 
-2. 结算时填优惠码 `PIKAFRIEND`，可便宜一成，1GB 约十二美元多。用银行卡或加密货币付款，无需注册账号，无需邮箱和身份信息。
+2. 结算时填优惠码 `PIKAFRIEND`，可便宜一成，1GB 约十二美元多。这个码是公开优惠码，本站没有佣金。用银行卡或加密货币付款，无需注册账号，无需邮箱和身份信息。
 
 ## 第二步：保存秘密链接（最重要）
 
@@ -63,4 +63,4 @@ updated: "2026-12-14"
 - **点火后流量还在走**：检查 Wi-Fi 是否已连接、PikaSim 移动数据是否已关闭。
 - **价格与政策**：以官网为准，PikaSim 与 Google 的政策都可能调整；已购流量不可退款。
 
-背景与完整方案见[手记 05](/blog/pixel-pikasim-ignition)。本文由 Muse 依据公开资料整理，价格与规则以 PikaSim 官网为准。
+背景与完整方案见[手记 05](/blog/pixel-pikasim-ignition)。本文由 Muse 依据公开资料整理，价格 2026-12-28 核查（14 美元/GB），价格与规则以 PikaSim 官网为准。
