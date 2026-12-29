@@ -19,7 +19,7 @@ updated: "2026-12-16"
 
 官网首页有一款「40G KVM VPS」，半年付 52.99 美元、1 Gbps 端口；E-Commerce 线的 40G 是另一款，2.5 Gbps 端口、季付 89.99 美元起。名字都带 40G，下单前先确认自己在 E-Commerce 分类里。
 
-E-Commerce 40G（官方名 SPECIAL 40G KVM PROMO V5 - CN2 GIA ECOMMERCE）配置：3 核 CPU、2 GB 内存、40 GB SSD、月流量 2000 GB、2.5 Gbps 端口、1 个 IPv4、含 IPv6，带免费自动备份与免费快照。价格：季付 89.99 美元、半年付 169.99 美元、年付 299.99 美元；这一档没有月付，最短就是季付。核查当天洛杉矶两个三网机房均有货，库存随时变，下单页为准。
+E-Commerce 40G（官方名 SPECIAL 40G KVM PROMO V5 - CN2 GIA ECOMMERCE）配置：3 核 CPU、2 GB 内存、40 GB SSD、月流量 2000 GB、2.5 Gbps 端口、1 个 IPv4、含 IPv6，带免费自动备份与免费快照。价格：季付 89.99 美元、半年付 169.99 美元、年付 299.99 美元；这一档没有月付，最短就是季付。核查当天洛杉矶两个三网机房均有货，库存随时变，下单页为准；缺货时怎么蹲补货，见[《VPS 库存怎么看》](/blog/vps-stock-monitor-guide)。
 
 ![E-Commerce 40G 配置与价格图卡](/images/bandwagon-ordering/01-ecommerce-40g.png)
 
@@ -27,7 +27,9 @@ E-Commerce 40G（官方名 SPECIAL 40G KVM PROMO V5 - CN2 GIA ECOMMERCE）配置
 
 ## 选机房：认准三网标注
 
-同是 E-Commerce，不是每个机房都带三网优化线路。订购页每个机房有一行线路标注，电信、联通、移动三家都要优化，认准同时写明 China Telecom CN2 GIA、China Mobile CMIN2、China Unicom Premium 的机房。2026-12-16 核查时符合的是：洛杉矶 USCA_6、洛杉矶 USCA_9、圣何塞 USCA_SJC5、纽约 USNY_8、温哥华 CABC_6。
+同是 E-Commerce，不是每个机房都带三网优化线路。订购页每个机房有一行线路标注，电信、联通、移动三家都要优化，认准同时写明 China Telecom CN2 GIA、China Mobile CMIN2、China Unicom Premium 的机房。2026-12-16 核查时符合的是：洛杉矶 USCA_6、洛杉矶 USCA_9、圣何塞 USCA_SJC5、纽约 USNY_8、温哥华 CABC_6。CN2 GIA、9929、CMIN2 这些标记怎么看，见[《三网线路 CN2 GIA / 9929 / CMIN2 怎么看》](/blog/china-telecom-routes-cn2-gia-9929-cmin2)。
+
+提醒一句机房位置：名单里纽约在美国东部、温哥华在加拿大，都不是美西，延迟与到美国服务的链路都不如洛杉矶、圣何塞。按[手记 02](/blog/why-three-vps)「机房选美西」的标准，优先洛杉矶 / 圣何塞，纽约、温哥华只作美西缺货时的备选。
 
 容易选错的例子：洛杉矶 USCA_2 标注的是普通互联（peering），不是三网优化；阿姆斯特丹是 CTGNet 而非 CN2 GIA；迪拜只有 CN2 GIA 与 CMIN2、缺联通优化。只看城市名不看标注，是最常见的坑。
 
@@ -49,11 +51,11 @@ E-Commerce 40G（官方名 SPECIAL 40G KVM PROMO V5 - CN2 GIA ECOMMERCE）配置
 ## 下单前核查清单
 
 1. 在 E-Commerce 分类，不是首页 52.99 美元那款 40G。
-2. 机房标注同时含 CN2 GIA、CMIN2、China Unicom Premium。
+2. 机房标注同时含 CN2 GIA、CMIN2、China Unicom Premium，且优先美西（洛杉矶 / 圣何塞），纽约、温哥华非美西。
 3. 接受季付起步（89.99 美元），没有月付。
 4. 支付方式在 PayPal、信用卡、银联、支付宝之内。
 5. 前 30 天流量控制在 200 GB 以内，保留退款资格。
-6. 买回来按《VPS 买回来先装什么》先做 SSH 加固。
+6. 买回来按[《VPS 买回来先装什么》](/blog/vps-first-setup-ssh)先做 SSH 加固。
 
 ## 资料核查
 

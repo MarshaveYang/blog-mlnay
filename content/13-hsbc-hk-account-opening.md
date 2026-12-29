@@ -67,4 +67,3 @@ updated: "2026-12-28"
 - 官方依据：[汇丰香港手机开户步骤及要求](https://www.hsbc.com.hk/zh-cn/ways-to-bank/mobile-apps/banking/account-opening/)、[如何开立香港银行账户](https://www.hsbc.com.hk/zh-cn/international/banking-in-hong-kong/)、[汇丰卓越理财申请须知](https://www.hsbc.com.hk/zh-cn/premier/)
 - 费用与例外：HSBC One 非香港身份证客户 2026 年 1 月 1 日或之后新开户，全面理财总值低于 10,000 港币时月费 100 港币；Premier 全面理财总值 1,000,000 港币，低额结存服务费每月 380 港币，首 6 个月豁免为现行优惠（至 2026 年 12 月 31 日）。分行材料清单（住址证明、收入证明等）官网未逐项公布，属待核验，以预约时银行清单为准。
 
-背景与完整经历见[手记 04](/blog/overseas-bank-card)。

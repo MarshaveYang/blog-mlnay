@@ -87,4 +87,3 @@ Club SIM 支持 Wi-Fi Calling，但公开资料与长期使用反馈一致：**�
 - 官方依据：[Club Sim 一般条款及细则第 14.5 条](https://www.clubsim.com.hk/zh/clubSim-tnc)、[通讯事务管理局办公室电话卡实名登记常见问题](https://www.ofca.gov.hk/sc/consumer_focus/guide/hot_topics/sim_registration/faq/index.html)
 - 费用与例外：保号须在上次购买服务组合后 365 日内再买任意服务组合，无自动续费。首购最低总额门槛、亚洲数据漫游通行证价格、支付方式与换卡 / 转 eSIM 收费本次未在官网原文核实，属待核验，具体金额暂不展示，下单与办理时以官网结算页和 App 在售为准。
 
-选卡背景与 ENC 的分工，见实战手记[《出海三件套之二：境外手机号》](/blog/overseas-phone-number)。

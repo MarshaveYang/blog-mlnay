@@ -65,7 +65,7 @@ updated: "2026-12-28"
 | 出口 | 以实测为准 | 英国或挪威，实测英国质量分 83–86 |
 | 风险 | 活动随时可改/停 | eSIM 只能下载一次，删了无法重装 |
 
-结论：先免费领 eSKIMO 点火，够用就不花钱；想要出口稳定、流量管够、长期省心，再买 PikaSim，步骤见基线 [PikaSim Forever eSIM 购买与点火](/blog/pikasim-forever-esim-ignition)。两张都是纯数据卡，收短信、接电话还得靠[手记 03](/blog/overseas-phone-number)里的实体卡方案。
+结论：先免费领 eSKIMO 点火，够用就不花钱；想要出口实测落在英国、流量管够、长期省心，再买 PikaSim（出口为英国或挪威，以实际分配为准），步骤见基线 [PikaSim Forever eSIM 购买与点火](/blog/pikasim-forever-esim-ignition)。两张都是纯数据卡，收短信、接电话还得靠[手记 03](/blog/overseas-phone-number)里的实体卡方案。
 
 ## 常见问题
 
