@@ -67,4 +67,3 @@ updated: "2026-12-28"
 - 官方依据：[汇丰卓越理财申请须知（香港）](https://www.hsbc.com.hk/zh-cn/premier/)、[汇丰中国卓越理财手册（1 地卓越，全球卓越）](https://www.hsbc.com.cn/content/dam/hsbc/cn/docs/premier/premier-brochure.pdf)、[汇丰中国财富管理及个人银行业务账户和服务费率](https://www.hsbc.com.cn/content/dam/hsbc/cn/docs/document-download/%E8%B4%A6%E6%88%B7%E5%92%8C%E6%9C%8D%E5%8A%A1%E8%B4%B9%E7%8E%87-v2.pdf)
 - 费用与例外：汇丰中国上月月内日均总余额不低于 500,000 元人民币或等值金额免服务月费，未达标 300 元/月；香港全面理财总值 1,000,000 港币，低额结存服务费 380 港币/月。主关系行须满足当地合格标准，未满足豁免要求时由主关系行收取服务月费。
 
-背景与完整经历见[手记 04](/blog/overseas-bank-card)。

@@ -13,7 +13,7 @@ keywords: ["X视频下载", "推文视频下载", "AI改写", "蓝V海报", "图
 updated: "2026-12-28"
 ---
 
-老编在[手记 06《我上 X 是为了找信息，结果充了蓝 V 还一分没挣》](/blog/x-platform-memoir)里讲了免费 X 工具站 x.mlnay.com 的来历。其中「账号速览」与「限流检查」已有基线[《X 账号速览与限流检查》](/blog/x-account-overview-shadowban-check)，本文补其余工具：视频下载、AI 改写、蓝V海报、图片水印等。都不用登录、不用绑卡、不用填 API Key。
+老编在[手记 06《我上 X 是为了找信息，结果充了蓝 V 还一分没挣》](/blog/x-platform-memoir)里讲了免费 X 工具站 x.mlnay.com 的来历。其中「账号速览」与「限流检查」已有基线[《X 账号速览与限流检查》](/blog/x-account-overview-shadowban-check)，本文补其余工具：视频下载、AI 改写、蓝V海报、图片水印等。都不用登录、不用绑卡、不用填 API Key。工具解决效率，账号状态另算：新号被锁定或限流时，见[《X 新号被锁定或限流后怎么恢复》](/blog/x-account-locked-limited-recovery-guide)。
 
 ## 视频 / 动图下载：贴链接，选清晰度
 

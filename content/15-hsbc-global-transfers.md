@@ -60,4 +60,3 @@ updated: "2026-12-28"
 - 官方依据：[环球转账到汇丰账户（汇丰香港）](https://www.hsbc.com.hk/zh-cn/transfer-payments/products/international/global-transfers/)、[汇丰香港转账限额说明（PDF）](https://forms.hsbc.com.hk/content/dam/hsbc/hk/docs/transfer-payments/master-limits-for-transfers-and-payments.pdf)
 - 费用与例外：环球私人银行、卓越理财尊尚、卓越理财及 HSBC One 客户免手续费；换汇汇率含汇差。个人购汇年度便利化额度为每人每年等值 50,000 美元（不是购汇上限，超额凭真实用途材料办理），见[国家外汇管理局个人外汇业务服务小贴士](https://www.safe.gov.cn/xiamen/file/file/20211022/f4794075e84e40dd9394be523a52731b.pdf)。
 
-背景与完整经历见[手记 04](/blog/overseas-bank-card)。

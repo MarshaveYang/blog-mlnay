@@ -13,7 +13,7 @@ keywords: ["PikaSim", "Forever eSIM", "秘密链接", "PIKAFRIEND", "点火"]
 updated: "2026-12-28"
 ---
 
-本文是[手记 05《Pixel 加 PikaSim：一次点火，长期联通海外》](/blog/pixel-pikasim-ignition)第三种办法的详细版。PikaSim Forever eSIM 是纯数据 eSIM，无号码、无通话、无短信；流量永不过期，14 美元/GB，可买 1/3/5/10/20GB；在中国大陆可用，出口在英国或挪威。只用来点火时买 1GB 足够。
+本文是[手记 05《Pixel 加 PikaSim：一次点火，长期联通海外》](/blog/pixel-pikasim-ignition)第三种办法的详细版。不想买卡，另外两种办法见[iPhone 热点共享点火 Pixel](/blog/iphone-hotspot-ignite-pixel)与 [Pixel 本机 FlClash 点火](/blog/flclash-ignite-pixel)；想先免费试，见 [eSKIMO 免费 250MB 不过期 eSIM](/blog/eskimo-free-esim-ignite-pixel)。PikaSim Forever eSIM 是纯数据 eSIM，无号码、无通话、无短信；流量永不过期，14 美元/GB，可买 1/3/5/10/20GB；在中国大陆可用，出口在英国或挪威。只用来点火时买 1GB 足够。
 
 ## 第一步：购买
 
@@ -44,7 +44,7 @@ updated: "2026-12-28"
 
    ![VPN by Google 已连接状态页](/images/pikasim-ignite/04-vpn-connected.jpg)
 
-3. 出口由点火 IP 决定：用 PikaSim 点火，出口稳定在英国。实测英国伦敦出口，IP 质量分 83 分（IP 已打码）：
+3. 出口由点火 IP 决定：PikaSim 出口为英国或挪威，以实际分配为准；本站实测落在英国伦敦，IP 质量分 83 分（IP 已打码）：
 
    ![英国出口 IP 检测，质量分 83](/images/pikasim-ignite/03-uk-exit-ip-score.jpg)
 
@@ -63,4 +63,4 @@ updated: "2026-12-28"
 - **点火后流量还在走**：检查 Wi-Fi 是否已连接、PikaSim 移动数据是否已关闭。
 - **价格与政策**：以官网为准，PikaSim 与 Google 的政策都可能调整；已购流量不可退款。
 
-背景与完整方案见[手记 05](/blog/pixel-pikasim-ignition)。本文由 Muse 依据公开资料整理，价格 2026-12-28 核查（14 美元/GB），价格与规则以 PikaSim 官网为准。
+本文由 Muse 依据公开资料整理，价格 2026-12-28 核查（14 美元/GB），价格与规则以 PikaSim 官网为准。
