@@ -10,7 +10,7 @@ camp: "bank"
 series: "overseas-bank-card"
 stage: "maintain"
 keywords: ["环球转账", "Global Transfers", "同名转账", "离岸人民币"]
-updated: "2026-12-14"
+updated: "2026-12-28"
 ---
 
 本文是[手记 04《出海三件套之三：境外银行卡》](/blog/overseas-bank-card)的派生基线。服务范围、限额与收费以汇丰各地区最新公布为准，本文数据核对于 2026 年 12 月。
@@ -28,7 +28,7 @@ updated: "2026-12-14"
 
 ## 同名账户转账步骤
 
-1. 确认两地账户已关联，Global View 能看到对方账户（关联方法见派生基线 02）。
+1. 确认两地账户已关联，Global View 能看到对方账户（关联方法见[《一地 Premier，全球 Premier》](/blog/hsbc-premier-global-recognition)）。
 2. 手机银行进入「环球转账 / Global Transfers」，选择汇出账户与收款账户（同名账户直接在列表选择，无需填账号）。
 3. 选择币种与金额，核对汇率与到账金额，确认提交。
 4. 在收款地 App 刷新确认到账，保存转账记录。
