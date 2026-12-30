@@ -13,7 +13,7 @@ keywords: ["VPN by Google资格", "Pixel VPN by Google", "Google账号地区", "
 updated: "2026-12-29"
 ---
 
-老编在[手记 05《Pixel 与 PikaSim 使用体验》](/blog/pixel-pikasim-ignition)里讲了点火的打法：Pixel 自带 VPN by Google，难的不是用，是第一次连上。但点火之前还有一道更靠前的关——**这台机器、这个账号，到底有没有资格用**。资格不对，点火步骤做得再标准也连不上。本文按 Google 官方帮助页把资格条件列成核查清单。
+老编在[手记 05《Pixel 加 PikaSim：一次点火，长期联通海外》](/blog/pixel-pikasim-ignition)里讲了点火的打法：Pixel 自带 VPN by Google，难的不是用，是第一次连上。但点火之前还有一道更靠前的关——**这台机器、这个账号，到底有没有资格用**。资格不对，点火步骤做得再标准也连不上。本文按 Google 官方帮助页把资格条件列成核查清单。
 
 ![VPN by Google 资格三件事](/images/vpn-by-google-guide/01-three-things.png)
 
