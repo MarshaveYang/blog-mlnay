@@ -29,7 +29,7 @@ updated: "2026-12-29"
 
 这是最容易踩的一条。VPN by Google 只在官方列出的国家/地区可用，2026-12-29 核查的名单包括美国、英国、德国、日本、韩国、新加坡、台湾等，**中国大陆与香港不在名单上**。亚洲范围内在名单里的是日本、韩国、新加坡、台湾。
 
-怎么确认自己的账号算哪个地区：官方给的方法是看 Google 服务条款页上「Country version（国家/地区版本）」一栏标注的国家。账号地区不在名单内，VPN by Google 可能根本不出现，或出现也连不上——这不是点火手法问题，先把账号地区这一关过了，再谈[点火办法](/blog/pixel-pikasim-ignition)。
+怎么确认自己的账号算哪个地区：官方给的方法是看 Google 服务条款页上「Country version（国家/地区版本）」一栏标注的国家。账号地区不在名单内，VPN by Google 可能根本不出现，或出现也连不上——这不是点火手法问题，先把账号地区这一关过了，再谈[点火办法](/blog/pixel-pikasim-ignition)。账号关联地区与 Play 国家是两回事，查法与改法见基线 [Google 账号地区怎么查](/blog/google-account-region-check-guide)。
 
 还需要一个个人 Google 账号或 Workspace 账号；Workspace 管理员可能限制 VPN 访问，受监督的儿童账号等不符合资格。
 
