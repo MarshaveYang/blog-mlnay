@@ -16,7 +16,7 @@ updated: "2026-12-28"
 
 我最近在用 Google Pixel。它自带 VPN by Google，免费、不限流量，速度不算快，但稳定。难的不是用，是第一次连上：它需要一个前置的海外网络环境，我管这一步叫点火。
 
-先提醒一句：整个过程要用你的 Google 账号，账号的国家/地区要在 VPN by Google 的支持名单里。中国大陆和香港都不在名单上，亚洲可选台湾、日本、新加坡、韩国，最好直接选美国。账号地区不对，VPN by Google 可能根本不出现。机型、账号地区、系统状态三关怎么核，见基线 [VPN by Google 资格核查](/blog/vpn-by-google-eligibility-guide)。
+先提醒一句：整个过程要用你的 Google 账号，账号的国家/地区要在 VPN by Google 的支持名单里。中国大陆和香港都不在名单上，亚洲可选台湾、日本、新加坡、韩国，最好直接选美国。账号地区不对，VPN by Google 可能根本不出现。机型、账号地区、系统状态三关怎么核，见基线 [VPN by Google 资格核查](/blog/vpn-by-google-eligibility-guide)；账号地区到底怎么查、和 Play 国家有什么区别，见基线 [Google 账号地区怎么查](/blog/google-account-region-check-guide)。
 
 ## 点火的几种办法
 
