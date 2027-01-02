@@ -66,3 +66,5 @@ Google Play 国家决定你在商店和应用里看到什么内容、用什么�
 ## 核查说明
 
 本文 2027-01-01 核查 Google 官方页面：隐私与条款 FAQ（账号关联地区的用途、新账号按创建地、满一年按过去一年主要使用地、搬家后约一年更新、VPN 掩盖 IP 等偏差原因、更改地区申请入口，https://policies.google.com/faq ）与 Google Play 帮助页《如何更改 Google Play 国家》（须人在新国家并有当地付款方式、90 天间隔、家庭组限制、余额与积分处理、48 小时更新，https://support.google.com/googleplay/answer/7431675 ）。规则以官方页面操作时为准；本文不提供伪造居住地或付款资料的方法。
+
+Apple 账户那边是一个地区、五道前置门槛，改法与中国大陆 90 天规则见基线 [Apple 账户国家/地区怎么改](/blog/apple-account-country-region-guide)。
